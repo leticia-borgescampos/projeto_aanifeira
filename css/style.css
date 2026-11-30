@@ -220,7 +220,12 @@ body {
   max-width: 800px;
 }
 
-.badge-fada {
+/* faz a etiqueta pequena e redonda, em letras
+   maiúsculas, que aparece em destaque para chamar a atenção antes do título.
+   Usei a cor de destaque com letra branca para ler bem, cantos bem
+   arredondados e um espacinho entre as letras para não ficar colado*/
+
+.badge-etiqueta {
   display: inline-block;
   background-color: var(--cor-destaque);
   color: #ffffff;
